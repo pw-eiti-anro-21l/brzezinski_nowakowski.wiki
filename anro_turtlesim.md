@@ -10,7 +10,7 @@ ros2 run anro_turtlesim turtlesim_control
   ```
   ros2 launch anro_turtlesim turtlesim_control.launch.py
   ```
-  ![RQT_GRAPH](docs/turtlesim_control_launch_rqt_graph.png)
+  ![RQT_GRAPH](https://media.githubusercontent.com/media/pw-eiti-anro-21l/brzezinski_nowakowski/main/anro_turtlesim/docs/turtlesim_control_launch_rqt_graph.png)
 ## Topics
 ### Published topics
 - `/turtle1/cmd_vel`
