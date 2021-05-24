@@ -5,7 +5,7 @@ Paczka stworzona na potrzeby piątych laboratoriów. Znajdują się w niej Node'
 - `ikin.py`
   Pobiera położenie i orientację z topicu `/PoseStamped`, a następnie liczy pożądane wartości poszczególnych stawów oraz publikuje je na topicu `/joint_states`.
   Interpolacja wielomianowa:
-  ![RQT_PLOT_IK_FK](docs/rqt_plot_ik_fk.png)
+  ![RQT_PLOT_IK_FK](https://media.githubusercontent.com/media/pw-eiti-anro-21l/brzezinski_nowakowski/main/anro_ik/docs/rqt_plot_ik_fk.png)
 - `oint.py`  
   Przyjmuje kolejno argumenty: współrzędna x, współrzędna y, współrzędna z, pitch, czas, rodzaj interpolacji. Na ich podstawie wysyła żądanie do serwisu
   `interpolacja_operacyjna`.
@@ -42,7 +42,7 @@ Paczka stworzona na potrzeby piątych laboratoriów. Znajdują się w niej Node'
   ros2 launch anro_ik ik.launch.py
   ```
   
-  ![RQT_GRAPH_IK](docs/rqt_graph_ik.png)
+  ![RQT_GRAPH_IK](https://media.githubusercontent.com/media/pw-eiti-anro-21l/brzezinski_nowakowski/main/anro_ik/docs/rqt_graph_ik.png)
   
 - `ik2.launch.py`  
   Uruchamia `ikin` oraz `oint_control_srv` z paczki `anro_ik`. W przeciwieństwie do `ik.launch.py` tu zadajemy prostokąt lub elipsę jako trajektorię.
