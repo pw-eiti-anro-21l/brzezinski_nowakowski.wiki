@@ -1,4 +1,4 @@
-# anro_interpolation
+# Interpolation
 Paczka stworzona na potrzeby czwartych laboratoriów. Dostarcza ona node'y interpolujące w przestrzeni konfiguracyjnej i operacyjnej.
 ## Usage
 ### Nodes
